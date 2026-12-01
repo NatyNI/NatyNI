@@ -4,12 +4,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NatyNI">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=620&lines=Building+custom+Python+MCP+servers+%F0%9F%A4%96;Connecting+AI+agents+to+real+APIs+%26+databases;Event-driven+microservices+%E2%80%A2+Redis+Streams+%E2%80%A2+Kafka;E2E+testing+with+Playwright+%2B+Pytest+%F0%9F%A7%AA" alt="typing"/>
-  </a>
+  <img src="./assets/typing.svg" width="620" alt="Building custom Python MCP servers · Connecting AI agents to real APIs &amp; databases · Event-driven microservices · E2E testing"/>
 </p>
 
 <p align="center">
+  <a href="https://natyni.github.io"><img src="https://img.shields.io/badge/Portfolio-natyni.github.io-2dd4bf?style=flat-square&logo=googlechrome&logoColor=white&labelColor=1f2937" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/natanael-nicolae-a6b243326/"><img src="https://img.shields.io/badge/LinkedIn-Natanael_Nicolae-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=1f2937" alt="LinkedIn"/></a>
   <a href="mailto:natinicolae@yahoo.com"><img src="https://img.shields.io/badge/Email-natinicolae@yahoo.com-0e7490?style=flat-square&logo=maildotru&logoColor=white&labelColor=1f2937" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Location-Romania_·_Remote-14b8a6?style=flat-square&logo=googlemaps&logoColor=white&labelColor=1f2937" alt="Location: Romania, open to remote"/>
