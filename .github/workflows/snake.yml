@@ -21,20 +21,6 @@ jobs:
             dist/github-snake.svg?color_snake=#0e7490
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#2dd4bf
 
-      - name: Add dark background to snake
-        run: |
-          sudo chown -R "$(id -u):$(id -g)" dist
-          python3 - <<'PY'
-          import re
-          p = "dist/github-snake-dark.svg"
-          s = open(p).read()
-          m = re.search(r'viewBox="([-\d.]+) ([-\d.]+) ([\d.]+) ([\d.]+)"', s)
-          x, y, w, h = m.groups()
-          rect = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#0d1117"/>'
-          s = re.sub(r'(<svg[^>]*>)', lambda mm: mm.group(1) + rect, s, count=1)
-          open(p, "w").write(s)
-          PY
-
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
