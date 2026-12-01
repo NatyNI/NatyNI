@@ -62,6 +62,7 @@ class Natanael:
 
 | | Project | What it does | Stack |
 |---|---|---|---|
+| ☀️ | [**SolarCast MCP**](https://github.com/NatyNI/solarcast-mcp) | Open-source MCP server that gives AI agents weather and rooftop-solar forecasts, and tells you the best hours to run appliances on solar power | Python · MCP · Open-Meteo · Pytest |
 | ⚡ | [**EcoGrid AI**](https://github.com/NatyNI/ecogrid-ai) | ML forecasts consumption and solar output for hybrid PV systems, then an optimizer picks solar, battery or grid and estimates cost and CO₂ savings | FastAPI · scikit-learn · React · TS |
 | 🪑 | [**Find My Seat**](https://github.com/NatyNI/find-my-seat-app) | Guests scan a QR code and find their wedding table on an interactive floor plan. In production on GCP | Flask · React · Tailwind · Nginx |
 | 🧩 | [**Microservices Explainer**](https://natyni.github.io/microservices-explainer/) | Interactive diagrams of auth flows across microservices | HTML · JS · Pages |
