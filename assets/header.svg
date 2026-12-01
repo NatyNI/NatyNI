@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-label="Natanael Nicolae — Software Engineer · AI-Driven Workflows &amp; System Integrations">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#0b3d91"/>
+      <stop offset=".5" stop-color="#0e7490"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#fff}
+      .n{font-size:54px;font-weight:700;letter-spacing:-.5px}
+      .d{font-size:19px;fill:#e0f2fe}
+      .f{animation:in 1.2s ease-out both}
+      .f2{animation-delay:.35s}
+      .w{animation:drift 9s ease-in-out infinite alternate}
+      @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+      @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-40px)}}
+      @media (prefers-reduced-motion:reduce){.f{animation:none}.w{animation:none}}
+    </style>
+  </defs>
+  <path d="M0 0H1000V160C860 205 760 130 620 152S380 215 230 182 60 140 0 162Z" fill="url(#g)"/>
+  <g class="w"><path d="M0 0H1040V128C900 172 780 104 620 128S380 186 220 160 60 118 0 134Z" fill="#fff" opacity=".07"/></g>
+  <text class="t n f" x="500" y="92" text-anchor="middle">Natanael Nicolae</text>
+  <text class="t d f f2" x="500" y="132" text-anchor="middle">Software Engineer · AI-Driven Workflows &amp; System Integrations</text>
+</svg>

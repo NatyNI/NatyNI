@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d91,50:0e7490,100:14b8a6&height=200&section=header&text=Natanael%20Nicolae&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20AI-Driven%20Workflows%20%26%20System%20Integrations&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="header"/>
+  <img src="./assets/header.svg" width="100%" alt="Natanael Nicolae — Software Engineer · AI-Driven Workflows & System Integrations"/>
 </p>
 
 <p align="center">
@@ -58,16 +58,15 @@ class Natanael:
 | 🧩 | [**Microservices Explainer**](https://natyni.github.io/microservices-explainer/) | Interactive diagrams of auth flows across microservices | HTML · JS · Pages |
 | ⚖️ | [**Go Load Balancer**](https://github.com/NatyNI/go-nginx-loadbalancer) | Custom load balancer with rolling and blue-green deploys on VMs | Go · Nginx · Bash |
 
-### 📊 Stats
+### 🐍 Contributions
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=NatyNI&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide=stars&title_color=2dd4bf&icon_color=2dd4bf" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NatyNI&layout=compact&theme=tokyonight&hide_border=true&title_color=2dd4bf" alt="langs"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/NatyNI/NatyNI/output/github-snake-dark.svg" alt="snake eating my contributions" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NatyNI/NatyNI/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NatyNI/NatyNI/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/NatyNI/NatyNI/output/github-snake.svg" alt="snake eating my contributions" width="100%"/>
+  </picture>
 </p>
 
 <!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14b8a6,50:0e7490,100:0b3d91&height=110&section=footer" width="100%" alt="footer"/>
+<img src="./assets/footer.svg" width="100%" alt="footer"/>
