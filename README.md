@@ -1,74 +1,16 @@
-<!-- Header -->
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Natanael Nicolae — Software Engineer · AI-Driven Workflows & System Integrations"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/NatyNI">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=620&lines=Building+custom+Python+MCP+servers+%F0%9F%A4%96;Connecting+AI+agents+to+real+APIs+%26+databases;Event-driven+microservices+%E2%80%A2+Redis+Streams+%E2%80%A2+Kafka;E2E+testing+with+Playwright+%2B+Pytest+%F0%9F%A7%AA" alt="typing"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/natanael-nicolae-a6b243326/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:natinicolae@yahoo.com"><img src="https://img.shields.io/badge/Email-0e7490?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Open_to-Remote-14b8a6?style=for-the-badge" alt="Open to remote"/>
-  <img src="https://komarev.com/ghpvc/?username=NatyNI&style=for-the-badge&color=0b3d91&label=VIEWS" alt="views"/>
-</p>
-
----
-
-### 👨‍💻 About me
-
-```python
-class Natanael:
-    role       = "Software Developer @ theMarketer"
-    focus      = ["AI-powered automation", "MCP servers", "API & system integrations", "event-driven backends"]
-    pipelines  = ["Redis Streams", "Kafka", "RabbitMQ", "queue workers"]
-    quality    = ["Playwright", "Pytest", "CI/CD quality gates"]
-    education  = "MSc Advanced Automation & Industrial Informatics"
-    open_to    = "remote"
-
-    def motto(self):
-        return "Bridging AI agents and real systems, one integration at a time."
-```
-
-### 🧰 Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,ts,js,react,vue,tailwind,php&theme=dark" alt="languages"/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka,rabbitmq,docker,nginx,gcp,githubactions,linux&theme=dark" alt="infra"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-14b8a6?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-</p>
-
-### ⭐ Featured projects
-
-| | Project | What it does | Stack |
-|---|---|---|---|
-| ⚡ | [**EcoGrid AI**](https://github.com/NatyNI/ecogrid-ai) | ML forecasts consumption and solar output for hybrid PV systems, then an optimizer picks solar, battery or grid and estimates cost and CO₂ savings | FastAPI · scikit-learn · React · TS |
-| 🪑 | [**Find My Seat**](https://github.com/NatyNI/find-my-seat-app) | Guests scan a QR code and find their wedding table on an interactive floor plan. In production on GCP | Flask · React · Tailwind · Nginx |
-| 🧩 | [**Microservices Explainer**](https://natyni.github.io/microservices-explainer/) | Interactive diagrams of auth flows across microservices | HTML · JS · Pages |
-| ⚖️ | [**Go Load Balancer**](https://github.com/NatyNI/go-nginx-loadbalancer) | Custom load balancer with rolling and blue-green deploys on VMs | Go · Nginx · Bash |
-
-### 💻 Languages
-
-<p align="center">
-  <img src="./assets/langs-dark.svg" alt="Languages I work with" width="60%"/>
-</p>
-
-### 🐍 Contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/NatyNI/NatyNI/output/github-snake-dark.svg" alt="snake eating my contributions" width="100%"/>
-</p>
-
-<!-- Footer -->
+<div align="center">
+<img src="./assets/header.svg" width="100%" alt="Natanael Nicolae — Software Engineer · AI-Driven Workflows &amp; System Integrations"/>
+<img src="./assets/typing.svg" width="100%" alt="Building custom Python MCP servers · Connecting AI agents to real APIs &amp; databases"/>
+<a href="https://www.linkedin.com/in/natanael-nicolae-a6b243326/"><img src="./assets/contact.svg" width="100%" alt="LinkedIn · natinicolae@yahoo.com · Open to remote"/></a>
+<img src="./assets/about.svg" width="100%" alt="About me"/>
+<img src="./assets/stack.svg" width="100%" alt="Tech stack: Python, FastAPI, Flask, TypeScript, JavaScript, React, Vue, Tailwind, PHP, PostgreSQL, MySQL, MongoDB, Redis, Kafka, RabbitMQ, Docker, Nginx, GCP, GitHub Actions, Linux"/>
+<img src="./assets/projects-title.svg" width="100%" alt="Featured projects"/>
+<a href="https://github.com/NatyNI/ecogrid-ai"><img src="./assets/project-ecogrid.svg" width="100%" alt="EcoGrid AI"/></a>
+<a href="https://github.com/NatyNI/find-my-seat-app"><img src="./assets/project-findmyseat.svg" width="100%" alt="Find My Seat"/></a>
+<a href="https://natyni.github.io/microservices-explainer/"><img src="./assets/project-microservices.svg" width="100%" alt="Microservices Explainer"/></a>
+<a href="https://github.com/NatyNI/go-nginx-loadbalancer"><img src="./assets/project-loadbalancer.svg" width="100%" alt="Go Load Balancer"/></a>
+<img src="./assets/langs.svg" width="100%" alt="Languages I work with"/>
+<img src="./assets/contrib-title.svg" width="100%" alt="Contributions"/>
+<img src="https://raw.githubusercontent.com/NatyNI/NatyNI/output/github-snake-dark.svg" width="100%" alt="Snake eating my contributions"/>
 <img src="./assets/footer.svg" width="100%" alt="footer"/>
+</div>

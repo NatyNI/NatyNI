@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 148" width="1000" height="148" role="img" aria-label="Find My Seat: Guests scan a QR code and find their wedding table on an interactive floor plan. Live in production on Google Cloud.">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0" stop-color="#0b3d91"/><stop offset=".5" stop-color="#0e7490"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs>
+<rect width="1000" height="148" fill="#0d1117"/>
+
+<rect x="20" y="8" width="960" height="132" rx="10" fill="#161b22" stroke="#30363d"/>
+<rect x="20" y="8" width="5" height="132" rx="2" fill="url(#g)"/>
+<text x="48" y="58" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="30">🪑</text>
+<text x="96" y="44" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#4493f8">Find My Seat</text>
+<text x="956" y="44" text-anchor="end" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">View repo →</text>
+<text x="96" y="70" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf3">Guests scan a QR code and find their wedding table on an interactive floor plan.</text>
+<text x="96" y="91" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="14.5" fill="#e6edf3">Live in production on Google Cloud.</text>
+<rect x="96.0" y="104" width="60.0" height="24" rx="12" fill="#0f2f2f" stroke="#1f5f5a"/><text x="126.0" y="120" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="12.5" fill="#5eead4">Flask</text><rect x="164.0" y="104" width="60.0" height="24" rx="12" fill="#0f2f2f" stroke="#1f5f5a"/><text x="194.0" y="120" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="12.5" fill="#5eead4">React</text><rect x="232.0" y="104" width="82.8" height="24" rx="12" fill="#0f2f2f" stroke="#1f5f5a"/><text x="273.4" y="120" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="12.5" fill="#5eead4">Tailwind</text><rect x="322.8" y="104" width="60.0" height="24" rx="12" fill="#0f2f2f" stroke="#1f5f5a"/><text x="352.8" y="120" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="12.5" fill="#5eead4">Nginx</text><rect x="390.8" y="104" width="44.8" height="24" rx="12" fill="#0f2f2f" stroke="#1f5f5a"/><text x="413.2" y="120" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="12.5" fill="#5eead4">GCP</text>
+</svg>
