@@ -10,10 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/natanael-nicolae-a6b243326/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:natinicolae@yahoo.com"><img src="https://img.shields.io/badge/Email-0e7490?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Open_to-Remote-14b8a6?style=for-the-badge" alt="Open to remote"/>
-  <img src="https://komarev.com/ghpvc/?username=NatyNI&style=for-the-badge&color=0b3d91&label=VIEWS" alt="views"/>
+  <a href="https://www.linkedin.com/in/natanael-nicolae-a6b243326/"><img src="https://img.shields.io/badge/LinkedIn-Natanael_Nicolae-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=1f2937" alt="LinkedIn"/></a>
+  <a href="mailto:natinicolae@yahoo.com"><img src="https://img.shields.io/badge/Email-natinicolae@yahoo.com-0e7490?style=flat-square&logo=maildotru&logoColor=white&labelColor=1f2937" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Location-Romania_·_Remote-14b8a6?style=flat-square&logo=googlemaps&logoColor=white&labelColor=1f2937" alt="Location: Romania, open to remote"/>
 </p>
 
 ---
