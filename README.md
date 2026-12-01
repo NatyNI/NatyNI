@@ -61,20 +61,13 @@ class Natanael:
 ### 💻 Languages
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg"/>
-    <img src="./assets/langs.svg" alt="Languages I work with" width="60%"/>
-  </picture>
+  <img src="./assets/langs-dark.svg" alt="Languages I work with" width="60%"/>
 </p>
 
 ### 🐍 Contributions
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NatyNI/NatyNI/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NatyNI/NatyNI/output/github-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/NatyNI/NatyNI/output/github-snake.svg" alt="snake eating my contributions" width="100%"/>
-  </picture>
+  <img src="https://raw.githubusercontent.com/NatyNI/NatyNI/output/github-snake-dark.svg" alt="snake eating my contributions" width="100%"/>
 </p>
 
 <!-- Footer -->
