@@ -49,7 +49,18 @@ class Natanael:
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 </p>
 
-### ⭐ Featured projects
+### 💼 Professional work @ theMarketer
+
+| | Area | What I build | Stack |
+|---|---|---|---|
+| 🤖 | **AI & MCP integrations** | Custom Python MCP servers that connect AI models and agents to enterprise APIs, databases and microservices for automated workflows | Python · MCP · Claude · REST APIs |
+| ⚙️ | **Event-driven pipelines** | Microservices with event-driven pipelines for notifications and tracking, using streams, cron jobs and queue workers | Redis Streams · Kafka · RabbitMQ |
+| 🔐 | **Service integrations** | Cross-system integrations secured with OAuth 2.0 and bearer auth, keeping data in sync across internal platforms | Python · OAuth 2.0 · Webhooks |
+| 🧪 | **Quality automation** | Automated E2E suites embedded in CI/CD, validating critical business workflows across UI and API | Playwright · Pytest · TypeScript · GitHub Actions |
+
+<sub>Company code is private. These describe my role and contributions.</sub>
+
+### ⭐ Personal projects
 
 | | Project | What it does | Stack |
 |---|---|---|---|
