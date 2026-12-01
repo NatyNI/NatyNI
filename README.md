@@ -58,16 +58,12 @@ class Natanael:
 | 🧩 | [**Microservices Explainer**](https://natyni.github.io/microservices-explainer/) | Interactive diagrams of auth flows across microservices | HTML · JS · Pages |
 | ⚖️ | [**Go Load Balancer**](https://github.com/NatyNI/go-nginx-loadbalancer) | Custom load balancer with rolling and blue-green deploys on VMs | Go · Nginx · Bash |
 
-### 📊 Stats
+### 💻 Languages
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NatyNI/NatyNI/output/stats-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/NatyNI/NatyNI/output/stats.svg" alt="GitHub stats" width="49%"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NatyNI/NatyNI/output/langs-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/NatyNI/NatyNI/output/langs.svg" alt="Most used languages" width="49%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg"/>
+    <img src="./assets/langs.svg" alt="Languages I work with" width="60%"/>
   </picture>
 </p>
 

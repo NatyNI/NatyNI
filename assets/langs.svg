@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="Languages I Work With">
+<style>
+.ti{font:600 17px 'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#0e7490}
+.lb{font:400 14px 'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#24292f}
+.vl{font:700 14px 'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#24292f}
+.sm{font:400 12px 'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#57606a}
+.row{animation:in .6s ease-out both}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.row{animation:none}}
+</style>
+<rect x=".5" y=".5" width="419" height="199" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text class="ti" x="24" y="36">Languages I Work With</text>
+<clipPath id="c"><rect x="24" y="56" width="372" height="10" rx="5"/></clipPath><rect x="24" y="56" width="372" height="10" rx="5" fill="#eaeef2"/><g clip-path="url(#c)"><rect x="24.00" y="56" width="148.80" height="10" fill="#3572A5"/><rect x="172.80" y="56" width="81.84" height="10" fill="#3178c6"/><rect x="254.64" y="56" width="59.52" height="10" fill="#f1e05a"/><rect x="314.16" y="56" width="37.20" height="10" fill="#e38c00"/><rect x="351.36" y="56" width="22.32" height="10" fill="#00ADD8"/><rect x="373.68" y="56" width="22.32" height="10" fill="#4F5D95"/></g><g class="row" style="animation-delay:0ms"><circle cx="30" cy="92" r="6" fill="#3572A5"/><text class="lb" x="44" y="96">Python</text><text class="sm" x="200" y="96" text-anchor="end">40%</text></g>
+<g class="row" style="animation-delay:100ms"><circle cx="220" cy="92" r="6" fill="#3178c6"/><text class="lb" x="234" y="96">TypeScript</text><text class="sm" x="390" y="96" text-anchor="end">22%</text></g>
+<g class="row" style="animation-delay:200ms"><circle cx="30" cy="122" r="6" fill="#f1e05a"/><text class="lb" x="44" y="126">JavaScript</text><text class="sm" x="200" y="126" text-anchor="end">16%</text></g>
+<g class="row" style="animation-delay:300ms"><circle cx="220" cy="122" r="6" fill="#e38c00"/><text class="lb" x="234" y="126">SQL</text><text class="sm" x="390" y="126" text-anchor="end">10%</text></g>
+<g class="row" style="animation-delay:400ms"><circle cx="30" cy="152" r="6" fill="#00ADD8"/><text class="lb" x="44" y="156">Go</text><text class="sm" x="200" y="156" text-anchor="end">6%</text></g>
+<g class="row" style="animation-delay:500ms"><circle cx="220" cy="152" r="6" fill="#4F5D95"/><text class="lb" x="234" y="156">PHP</text><text class="sm" x="390" y="156" text-anchor="end">6%</text></g>
+</svg>
